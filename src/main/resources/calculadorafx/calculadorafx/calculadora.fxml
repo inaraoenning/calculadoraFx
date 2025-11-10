@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane maxHeight="400.0" maxWidth="300.0" minHeight="400.0" minWidth="300.0" prefHeight="400.0" prefWidth="300.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="calculadorafx.calculadorafx.CalculadoraController">
+    <children>
+        <HBox alignment="CENTER" layoutX="39.0" layoutY="58.0" prefHeight="50.0" prefWidth="223.0" spacing="20.0">
+            <children>
+                <TextField fx:id="txtNumero1" />
+                <TextField fx:id="txtNumero2" />
+            </children>
+        </HBox>
+        <HBox alignment="CENTER" layoutX="28.0" layoutY="132.0" prefHeight="100.0" prefWidth="245.0" spacing="20.0">
+            <children>
+                <Button fx:id="btnSomar" mnemonicParsing="false" text="+">
+                    <padding>
+                        <Insets bottom="10.0" left="15.0" right="15.0" top="10.0" />
+                    </padding>
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Button>
+                <Button fx:id="btnSubtrair" mnemonicParsing="false" text="-">
+                    <padding>
+                        <Insets bottom="10.0" left="15.0" right="15.0" top="10.0" />
+                    </padding>
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Button>
+                <Button fx:id="btnMultiplicar" mnemonicParsing="false" text="*">
+                    <padding>
+                        <Insets bottom="10.0" left="15.0" right="15.0" top="10.0" />
+                    </padding>
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Button>
+                <Button fx:id="btnDividir" mnemonicParsing="false" text="/">
+                    <padding>
+                        <Insets bottom="10.0" left="15.0" right="15.0" top="10.0" />
+                    </padding>
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Button>
+            </children>
+            <padding>
+                <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+            </padding>
+        </HBox>
+        <Label fx:id="lblResultado" layoutX="122.0" layoutY="259.0" text="Resultado:" />
+    </children>
+</AnchorPane>
